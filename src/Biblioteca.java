@@ -58,11 +58,11 @@ public class Biblioteca {
         String s = "";
         int contador = 0;
         int contadorDispo = 0;
-        for (int i = 0; i < librosDisp.length; i++) {
+        for (int i = 0; i < numLibros; i++) {
             contador++;
             s += contador+ "" + librosDisp[i] + "\n";
         }
-        for (int i = 0; i < librosDisp.length; i++) {
+        for (int i = 0; i < numLibros; i++) {
             if (librosDisp[i].isDisponible()){
                 contadorDispo++;
             }

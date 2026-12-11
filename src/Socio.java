@@ -12,12 +12,12 @@ public class Socio {
         numLibros = 0;
     }
 
-    public boolean pedirLibro (Biblioteca biblioteca, String titulo){
+    /**public boolean pedirLibro (Biblioteca biblioteca, String titulo){
         if (numLibros >= 3){
             return false;
         }else {
             biblioteca.prestar(titulo);
         }
 
-    }
+    }**/
 }
