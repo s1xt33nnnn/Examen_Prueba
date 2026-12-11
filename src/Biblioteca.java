@@ -3,11 +3,11 @@ public class Biblioteca {
     private int numLibros;
 
     public Biblioteca(int cantidadLibros) {
-        librosDisp = new Libro[100];
+        librosDisp = new Libro[40];
     }
 
     public boolean añadirLibro() {
-        if (numLibros >= librosDisp.length) {
+        if (numLibros > librosDisp.length) {
             return false;
         }
         return true;
