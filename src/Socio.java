@@ -18,5 +18,6 @@ public class Socio {
         }else {
             biblioteca.prestar(titulo);
         }
+
     }
 }
