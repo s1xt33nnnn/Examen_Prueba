@@ -3,37 +3,40 @@ public class Biblioteca {
     private int numLibros;
 
     public Biblioteca(int cantidadLibros) {
-        librosDisp = new Libro[40];
+        librosDisp = new Libro[cantidadLibros];
     }
 
-    public boolean añadirLibro() {
-        if (numLibros > librosDisp.length) {
+    public boolean anadirLibro(Libro libro1) {
+        if (numLibros >= librosDisp.length) {
             return false;
+        }else {
+            librosDisp[numLibros] = libro1;
+            numLibros++;
+            return true;
         }
-        return true;
     }
 
     public Libro[] buscarPorAutor(String autor) {
         int contador = 0;
-        for (int i = 0; i <= librosDisp.length; i++) {
+        for (int i = 0; i < numLibros; i++) {
             if (librosDisp[i].getAutor().equals(autor)) {
                 contador++;
             }
         }
         Libro[] librosAutores = new Libro[contador];
         contador = 0;
-        for (int i = 0; i < librosDisp.length; i++) {
+        for (int i = 0; i < numLibros; i++) {
             if (librosDisp[i].getAutor().equals(autor)) {
                 librosAutores[contador] = librosDisp[i];
                 contador++;
             }
         }
-        return librosDisp;
+        return librosAutores;
     }
 
     public boolean prestar(String titulo) {
 
-        for (int i = 0; i < librosDisp.length; i++) {
+        for (int i = 0; i < numLibros; i++) {
             if (librosDisp[i].getTitulo().equals(titulo)) {
                 if (librosDisp[i].isDisponible()) {
                     librosDisp[i].setDisponible(false);
@@ -45,7 +48,7 @@ public class Biblioteca {
     }
 
     public void devolver(String titulo) {
-        for (int i = 0; i <= librosDisp.length; i++) {
+        for (int i = 0; i < numLibros; i++) {
             if (librosDisp[i].getTitulo().equals(titulo)) {
                 librosDisp[i].setDisponible(true);
                 return;

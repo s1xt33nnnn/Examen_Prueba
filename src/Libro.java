@@ -1,13 +1,13 @@
 public class Libro {
     private String titulo;
     private String autor;
-    private int año;
+    private int anio;
     private boolean disponible;
 
-    public Libro(String titulo, String autor, int año, boolean disponible) {
+    public Libro(String titulo, String autor, int anio, boolean disponible) {
         this.titulo = titulo;
         this.autor = autor;
-        this.año = año;
+        this.anio = anio;
         this.disponible = disponible;
     }
 
@@ -19,8 +19,8 @@ public class Libro {
         return autor;
     }
 
-    public int getAño() {
-        return año;
+    public int getAno() {
+        return anio;
     }
 
     public boolean isDisponible() {
@@ -39,6 +39,6 @@ public class Libro {
         }else {
             s = "prestado";
         }
-        return titulo + " ( "+ autor + ", " + año + ") - " + s ;
+        return " " +titulo + " ("+ autor + ", " + anio + ") - " + s ;
     }
 }
